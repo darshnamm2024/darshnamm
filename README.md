@@ -1,26 +1,30 @@
-# Darshnamm – Ram Mandir Pilgrimage Information Website
+# Darshnamm – updated website prototype
 
-A lightweight, bilingual (Hindi/English), responsive static website prototype.
+## Contents
+- `index.html` – bilingual Hindi/English website
+- `images/` – four user-provided WebP photographs used by the website
 
-## Run locally
-Open `index.html` in a modern browser. No build tools, database, backend, or API keys are required.
+## Local preview
+Open `index.html` in a modern browser. Keep the `images` folder beside it.
 
-## Contact links
-The prototype uses phone and WhatsApp number `+91 83685 57471` as supplied.
+## Deploy to the existing GitHub repository
+Upload/replace `index.html` at the repository root and upload the complete `images` folder at the same level:
+```
+darshnamm/
+  index.html
+  images/
+    hanuman-garhi.webp
+    ram-mandir-night.webp
+    ram-mandir-day.webp
+    ram-lalla.webp
+```
+The image paths in the HTML are relative (`./images/...`) so they work under the GitHub Pages project URL.
 
-## Free hosting
-### GitHub Pages
-1. Create a GitHub repository (for example, `darshnamm`).
-2. Upload `index.html` to the repository root.
-3. Open repository Settings → Pages.
-4. Under Build and deployment, choose Deploy from a branch, select `main` and `/ (root)`, then Save.
-5. GitHub Pages will provide a free `github.io` URL.
+## Image credits and rights
+All four images were supplied by the site owner in this conversation. Their original photographer/publication source and licence were not provided. The website includes a transparent credit note saying this. Before public launch, verify that you have permission to publish each image and replace the note with the required photographer/source/licence attribution where known.
 
-### Cloudflare Pages
-Create a Pages project, upload the static site, and deploy. No server is required.
+## Contact
+Call: +91 83685 57471
+WhatsApp: https://wa.me/918368557471
 
-## Before publishing
-- Confirm that the contact number is authorised for public display and can receive calls/WhatsApp.
-- Verify all darshan/aarti timings, entry requirements, travel and accommodation information from official/current sources before adding specific claims.
-- Replace any sample or outdated content with verified information.
-- The site clearly states it is independent and does not guarantee darshan, VIP access, or bookings.
+The site is an independent information website and does not claim official temple affiliation or guarantee darshan/booking.
